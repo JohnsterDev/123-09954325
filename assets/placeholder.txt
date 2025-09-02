@@ -1,0 +1,5 @@
+Esta pasta deve conter as imagens do projeto.
+
+Para o projeto funcionar, você precisa:
+1. Adicionar a imagem "soterramento_araguari_1.jpeg" nesta pasta
+2. Ou alterar o caminho da imagem no App.jsx para uma imagem existente

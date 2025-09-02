@@ -1,0 +1,67 @@
+version: '3.8'
+
+services:
+  # Aplicação principal
+  vakinha-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: vakinha-app
+    ports:
+      - "3000:80"
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - vakinha-network
+
+  # Serviço de desenvolvimento (opcional)
+  vakinha-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    container_name: vakinha-dev
+    ports:
+      - "3001:3000"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    environment:
+      - NODE_ENV=development
+      - CHOKIDAR_USEPOLLING=true
+    restart: unless-stopped
+    networks:
+      - vakinha-network
+    profiles:
+      - dev
+
+  # Nginx reverso (opcional para produção)
+  nginx-proxy:
+    image: nginx:alpine
+    container_name: vakinha-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx-proxy.conf:/etc/nginx/nginx.conf:ro
+      - ./ssl:/etc/nginx/ssl:ro
+    depends_on:
+      - vakinha-app
+    restart: unless-stopped
+    networks:
+      - vakinha-network
+    profiles:
+      - production
+
+networks:
+  vakinha-network:
+    driver: bridge
+
+volumes:
+  vakinha-data:

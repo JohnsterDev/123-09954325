@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ajude Dona Maria, vítima de acidente em Araguari. Sua doação pode fazer a diferença na recuperação e reconstrução da casa.">
+    <meta name="keywords" content="ajuda, doação, acidente, Araguari, vakinha, solidariedade">
+    <meta name="author" content="Campanha de Solidariedade">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ajudemaria.com.br/">
+    <meta property="og:title" content="Ajude Dona Maria - Campanha de Solidariedade">
+    <meta property="og:description" content="Dona Maria, 70 anos, vítima de acidente em Araguari, precisa da sua ajuda para se recuperar e reconstruir sua casa.">
+    <meta property="og:image" content="./assets/images/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://ajudemaria.com.br/">
+    <meta property="twitter:title" content="Ajude Dona Maria - Campanha de Solidariedade">
+    <meta property="twitter:description" content="Dona Maria, 70 anos, vítima de acidente em Araguari, precisa da sua ajuda para se recuperar e reconstruir sua casa.">
+    <meta property="twitter:image" content="./assets/images/og-image.jpg">
+
+    <title>Ajude Dona Maria - Campanha de Solidariedade</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="./assets/images/favicon.ico">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="./styles/main.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">Ajude Dona Maria</h1>
+                <nav class="nav">
+                    <a href="#sobre" class="nav-link">Sobre</a>
+                    <a href="#ajuda" class="nav-link">Como Ajudar</a>
+                    <a href="#atualizacoes" class="nav-link">Atualizações</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Ajude Dona Maria a se Recuperar</h1>
+                <p class="hero-subtitle">Uma idosa de 70 anos vítima de um trágico acidente em Araguari precisa da sua solidariedade</p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary" onclick="scrollToSection('ajuda')">
+                        <i class="fas fa-heart"></i>
+                        Quero Ajudar Agora
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Progress Bar -->
+    <section class="progress-section">
+        <div class="container">
+            <div class="progress-card">
+                <h2 class="progress-title">Meta da Campanha</h2>
+                <div class="progress-info">
+                    <div class="progress-amount">
+                        <span class="current">R$ 15.000,00</span>
+                        <span class="target">de R$ 50.000,00</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 30%"></div>
+                    </div>
+                    <p class="progress-percentage">30% da meta atingida</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="sobre">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">A História de Dona Maria</h2>
+                    <p class="about-description">
+                        No dia 20 de agosto de 2025, Dona Maria, uma idosa de 70 anos residente na zona rural de Araguari, 
+                        Triângulo Mineiro, foi vítima de um trágico acidente. Um caminhão desgovernado atingiu sua casa, 
+                        causando o desabamento da estrutura e deixando-a soterrada.
+                    </p>
+                    <p class="about-description">
+                        Após o resgate, Dona Maria foi diagnosticada com traumatismo craniano leve, escoriações e 
+                        laceração na perna esquerda. Além dos ferimentos físicos, ela perdeu sua casa e todos os seus 
+                        pertences no acidente.
+                    </p>
+                    <p class="about-description">
+                        <strong>Nossa meta é arrecadar R$ 50.000,00</strong> para ajudar Dona Maria com:
+                    </p>
+                    <ul class="help-list">
+                        <li><i class="fas fa-medical-kit"></i> Tratamento médico e fisioterapia</li>
+                        <li><i class="fas fa-home"></i> Reconstrução da casa</li>
+                        <li><i class="fas fa-utensils"></i> Alimentação e necessidades básicas</li>
+                        <li><i class="fas fa-pills"></i> Medicamentos e cuidados especiais</li>
+                    </ul>
+                </div>
+                <div class="about-media">
+                    <div class="video-placeholder">
+                        <i class="fas fa-play-circle"></i>
+                        <p>Vídeo da Campanha</p>
+                        <small>Clique para assistir</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Help Section -->
+    <section class="help" id="ajuda">
+        <div class="container">
+            <h2 class="section-title">Como Você Pode Ajudar</h2>
+            <p class="section-subtitle">Sua doação pode fazer a diferença na vida de Dona Maria</p>
+            
+            <div class="donation-methods">
+                <!-- PIX Method -->
+                <div class="donation-method">
+                    <div class="method-header">
+                        <i class="fas fa-qrcode"></i>
+                        <h3>Doação via PIX</h3>
+                    </div>
+                    <div class="pix-info">
+                        <div class="pix-key">
+                            <label>Chave PIX:</label>
+                            <div class="key-display">
+                                <span id="pixKey">123.456.789-00</span>
+                                <button class="btn-copy" onclick="copyPixKey()">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="qr-code">
+                            <img src="./assets/images/qr-code-placeholder.png" alt="QR Code PIX" class="qr-image">
+                            <p>Escaneie o QR Code com seu app bancário</p>
+                        </div>
+                        <div class="pix-copy">
+                            <label>Código PIX (Copia e Cola):</label>
+                            <div class="copy-code">
+                                <textarea id="pixCode" readonly rows="3">00020126580014br.gov.bcb.pix013612345678901234567890520400005303986540510.005802BR5913Dona Maria6008Araguari62070503***6304ABCD</textarea>
+                                <button class="btn-copy" onclick="copyPixCode()">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bank Transfer Method -->
+                <div class="donation-method">
+                    <div class="method-header">
+                        <i class="fas fa-university"></i>
+                        <h3>Transferência Bancária</h3>
+                    </div>
+                    <div class="bank-info">
+                        <div class="bank-details">
+                            <p><strong>Banco:</strong> Banco do Brasil</p>
+                            <p><strong>Agência:</strong> 1234-5</p>
+                            <p><strong>Conta:</strong> 12345-6</p>
+                            <p><strong>Tipo:</strong> Conta Corrente</p>
+                            <p><strong>Favorecido:</strong> Maria da Silva</p>
+                            <p><strong>CPF:</strong> 123.456.789-00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Updates Section -->
+    <section class="updates" id="atualizacoes">
+        <div class="container">
+            <h2 class="section-title">Atualizações da Campanha</h2>
+            <div class="updates-timeline">
+                <div class="update-item">
+                    <div class="update-date">25/08/2025</div>
+                    <div class="update-content">
+                        <h3>Dona Maria está se recuperando bem!</h3>
+                        <p>Após os primeiros dias de tratamento, Dona Maria está respondendo bem aos medicamentos. 
+                        Os médicos estão otimistas com sua recuperação. Obrigado a todos que já contribuíram!</p>
+                    </div>
+                </div>
+                <div class="update-item">
+                    <div class="update-date">22/08/2025</div>
+                    <div class="update-content">
+                        <h3>Campanha iniciada com sucesso</h3>
+                        <p>Iniciamos a campanha para ajudar Dona Maria. Já recebemos as primeiras doações e 
+                        agradecemos a solidariedade de todos. Vamos juntos fazer a diferença!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Perguntas Frequentes</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Como posso ter certeza de que minha doação será usada corretamente?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Todas as doações são direcionadas diretamente para a conta bancária de Dona Maria ou sua família. 
+                        Publicamos atualizações regulares sobre o uso dos recursos e o progresso da recuperação.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Posso doar qualquer valor?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim! Qualquer valor é bem-vindo e faz diferença. Desde R$ 5,00 até valores maiores, 
+                        cada doação contribui para a recuperação de Dona Maria.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Como posso acompanhar o progresso da campanha?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Acompanhe nossa barra de progresso no topo da página e as atualizações na seção "Atualizações da Campanha". 
+                        Também compartilhamos novidades em nossas redes sociais.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <p class="section-subtitle">Tem dúvidas ou quer saber mais sobre a campanha?</p>
+            
+            <div class="contact-methods">
+                <div class="contact-method">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp</h3>
+                    <p>Fale diretamente conosco</p>
+                    <a href="https://wa.me/5534999999999?text=Olá! Gostaria de saber mais sobre a campanha da Dona Maria" 
+                       class="btn btn-whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        Enviar Mensagem
+                    </a>
+                </div>
+                
+                <div class="contact-method">
+                    <i class="fas fa-envelope"></i>
+                    <h3>E-mail</h3>
+                    <p>Envie suas dúvidas por e-mail</p>
+                    <a href="mailto:contato@ajudemaria.com.br" class="btn btn-email">
+                        <i class="fas fa-envelope"></i>
+                        Enviar E-mail
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Ajude Dona Maria</h3>
+                    <p>Uma campanha de solidariedade para ajudar uma idosa vítima de acidente em Araguari, MG.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Compartilhe</h3>
+                    <div class="social-links">
+                        <a href="https://wa.me/?text=Ajude%20Dona%20Maria%20-%20Campanha%20de%20Solidariedade%20https://ajudemaria.com.br" 
+                           target="_blank" class="social-link whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://www.facebook.com/sharer/sharer.php?u=https://ajudemaria.com.br" 
+                           target="_blank" class="social-link facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://twitter.com/intent/tweet?text=Ajude%20Dona%20Maria%20-%20Campanha%20de%20Solidariedade&url=https://ajudemaria.com.br" 
+                           target="_blank" class="social-link twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://ajudemaria.com.br" 
+                           target="_blank" class="social-link linkedin">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Links Úteis</h3>
+                    <ul class="footer-links">
+                        <li><a href="#sobre">Sobre a Campanha</a></li>
+                        <li><a href="#ajuda">Como Ajudar</a></li>
+                        <li><a href="#atualizacoes">Atualizações</a></li>
+                        <li><a href="#faq">Perguntas Frequentes</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Campanha Ajude Dona Maria. Todos os direitos reservados.</p>
+                <p>Desenvolvido com ❤️ para fazer a diferença</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <div class="floating-whatsapp">
+        <a href="https://wa.me/5534999999999?text=Olá! Gostaria de ajudar Dona Maria" 
+           target="_blank" class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="./config.js"></script>
+    <script src="./scripts/main.js"></script>
+</body>
+</html>
